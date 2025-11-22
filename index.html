@@ -1,0 +1,717 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Aasritha Thalamati - Full-Stack Web Developer & AI Enthusiast | Portfolio">
+    <meta name="keywords" content="Full-Stack Developer, Angular, Web Development, AI, Cloud Computing">
+    <meta name="author" content="Aasritha Thalamati">
+    <title>Aasritha Thalamati | Full-Stack Developer & AI Enthusiast</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Custom Cursor Trail -->
+    <div id="cursor-trail"></div>
+
+    <!-- Animated Background -->
+    <div class="animated-bg">
+        <div class="bg-sphere bg-sphere-1"></div>
+        <div class="bg-sphere bg-sphere-2"></div>
+        <div class="bg-sphere bg-sphere-3"></div>
+    </div>
+
+    <!-- Navigation -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <div class="logo">
+                <span class="logo-text">AT</span>
+            </div>
+            
+            <div class="nav-menu" id="nav-menu">
+                <a href="#home" class="nav-link active" data-section="home">Home</a>
+                <a href="#about" class="nav-link" data-section="about">About</a>
+                <a href="#skills" class="nav-link" data-section="skills">Skills</a>
+                <a href="#services" class="nav-link" data-section="services">Services</a>
+                <a href="#projects" class="nav-link" data-section="projects">Projects</a>
+                <a href="#experience" class="nav-link" data-section="experience">Experience</a>
+                <a href="#education" class="nav-link" data-section="education">Education</a>
+                <a href="#certifications" class="nav-link" data-section="certifications">Certifications</a>
+                <a href="#contact" class="nav-link" data-section="contact">Contact</a>
+            </div>
+
+            <div class="hamburger" id="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero-section">
+        <div class="container">
+            <div class="hero-content">
+                <div class="hero-text">
+                    <span class="hero-label">Welcome to my portfolio</span>
+                    <h1 class="hero-title">
+                        <span class="gradient-text">Aasritha Thalamati</span>
+                    </h1>
+                    <p class="hero-subtitle">Full-Stack Web Developer & AI Enthusiast</p>
+                    <p class="hero-description">
+                        Third-year CSE student at SIMATS Engineering, passionate about full-stack development, 
+                        cloud computing, and AI-driven solutions.
+                    </p>
+                    
+                    <div class="hero-badges">
+                        <span class="badge">Angular Developer</span>
+                        <span class="badge">Cloud & Firebase</span>
+                        <span class="badge">eCommerce Specialist</span>
+                        <span class="badge">Oracle SQL Certified</span>
+                    </div>
+
+                    <div class="hero-buttons">
+                        <a href="#projects" class="btn btn-primary">
+                            View My Work
+                            <svg class="btn-icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <polyline points="9 18 15 12 9 6"></polyline>
+                            </svg>
+                        </a>
+                        <a href="#contact" class="btn btn-secondary">Let's Collaborate</a>
+                    </div>
+                </div>
+
+                <div class="hero-image">
+                    <div class="profile-circle">
+                        <div class="profile-inner">
+                            <div class="profile-emoji">👩‍💻</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about-section">
+        <div class="container">
+            <h2 class="section-title gradient-text">About Me</h2>
+            
+            <div class="about-grid">
+                <div class="about-text">
+                    <p class="about-para">
+                        I'm a third-year Computer Science and Engineering student at SIMATS Engineering, Chennai, 
+                        pursuing my B.E. in CSE (2023-2027). My journey in tech is driven by a passion for 
+                        creating innovative solutions that make a real-world impact.
+                    </p>
+                    <p class="about-para">
+                        I specialize in building modern web applications, particularly eCommerce platforms, 
+                        where I combine my skills in full-stack development with cloud technologies and AI. 
+                        My experience ranges from developing dynamic Angular applications to working with 
+                        databases like MongoDB and Oracle SQL.
+                    </p>
+                    <p class="about-para">
+                        Beyond coding, I'm actively involved in leadership roles through YUCI and SIMATS MUN, 
+                        where I've honed my communication, teamwork, and project management skills. I believe 
+                        in the power of collaboration and am always excited to work on innovative tech solutions 
+                        with like-minded individuals.
+                    </p>
+
+                    <div class="about-highlights">
+                        <div class="highlight-item">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <polyline points="16 18 22 12 16 6"></polyline>
+                                <polyline points="8 6 2 12 8 18"></polyline>
+                            </svg>
+                            <span>Full-Stack Development</span>
+                        </div>
+                        <div class="highlight-item highlight-purple">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M18 10h-1.26A8 8 0 1 0 9 20h9a5 5 0 0 0 0-10z"></path>
+                            </svg>
+                            <span>Cloud Computing</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="about-cards">
+                    <div class="info-card card-cyan">
+                        <div class="card-header">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path>
+                                <circle cx="12" cy="10" r="3"></circle>
+                            </svg>
+                            <h3>Location</h3>
+                        </div>
+                        <p>Chennai, Tamil Nadu, India</p>
+                    </div>
+
+                    <div class="info-card card-purple">
+                        <div class="card-header">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <rect x="2" y="7" width="20" height="14" rx="2" ry="2"></rect>
+                                <path d="M16 21V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v16"></path>
+                            </svg>
+                            <h3>Role</h3>
+                        </div>
+                        <p>Student & Full-Stack Developer</p>
+                    </div>
+
+                    <div class="info-card card-cyan">
+                        <div class="card-header">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M22 10v6M2 10l10-5 10 5-10 5z"></path>
+                                <path d="M6 12v5c3 3 9 3 12 0v-5"></path>
+                            </svg>
+                            <h3>Current</h3>
+                        </div>
+                        <p>3rd Year, SIMATS Engineering</p>
+                        <p class="card-subtext">CGPA: 9.125/10.0</p>
+                    </div>
+
+                    <div class="info-card card-purple">
+                        <h3 class="card-title">Core Strengths</h3>
+                        <div class="strength-tags">
+                            <span class="strength-tag">Leadership</span>
+                            <span class="strength-tag">Teamwork</span>
+                            <span class="strength-tag">Communication</span>
+                            <span class="strength-tag">Collaboration</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills" class="skills-section">
+        <div class="container">
+            <h2 class="section-title gradient-text">Technical Skills</h2>
+            
+            <div class="skills-grid">
+                <div class="skill-category">
+                    <h3 class="category-title">Programming Languages</h3>
+                    <div class="skill-tags">
+                        <span class="skill-tag">Python</span>
+                        <span class="skill-tag">C</span>
+                        <span class="skill-tag">C++</span>
+                        <span class="skill-tag">SQL</span>
+                        <span class="skill-tag">JavaScript</span>
+                    </div>
+                </div>
+
+                <div class="skill-category">
+                    <h3 class="category-title">Database & Data</h3>
+                    <div class="skill-tags">
+                        <span class="skill-tag">Oracle SQL</span>
+                        <span class="skill-tag">MongoDB</span>
+                        <span class="skill-tag">DBMS</span>
+                        <span class="skill-tag">Tableau</span>
+                    </div>
+                </div>
+
+                <div class="skill-category">
+                    <h3 class="category-title">Web & Front-End</h3>
+                    <div class="skill-tags">
+                        <span class="skill-tag">HTML</span>
+                        <span class="skill-tag">CSS</span>
+                        <span class="skill-tag">Angular</span>
+                        <span class="skill-tag">TypeScript</span>
+                        <span class="skill-tag">Firebase</span>
+                        <span class="skill-tag">Figma</span>
+                    </div>
+                </div>
+
+                <div class="skill-category">
+                    <h3 class="category-title">Cloud & Tools</h3>
+                    <div class="skill-tags">
+                        <span class="skill-tag">Google Cloud</span>
+                        <span class="skill-tag">Firebase</span>
+                        <span class="skill-tag">Git</span>
+                        <span class="skill-tag">Jira</span>
+                        <span class="skill-tag">VS Code</span>
+                    </div>
+                </div>
+
+                <div class="skill-category">
+                    <h3 class="category-title">Deployment</h3>
+                    <div class="skill-tags">
+                        <span class="skill-tag">Vercel</span>
+                        <span class="skill-tag">Netlify</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section id="services" class="services-section">
+        <div class="container">
+            <h2 class="section-title gradient-text">Services</h2>
+            
+            <div class="services-grid">
+                <div class="service-card">
+                    <div class="service-icon">
+                        <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <polyline points="16 18 22 12 16 6"></polyline>
+                            <polyline points="8 6 2 12 8 18"></polyline>
+                        </svg>
+                    </div>
+                    <h3 class="service-title">Full-Stack Web Development</h3>
+                    <p class="service-description">
+                        End-to-end development of modern web applications using Angular, MongoDB/Oracle databases, 
+                        REST APIs, and deployment to platforms like Netlify and Vercel. Focus on responsive design, 
+                        performance optimization, and scalable architecture.
+                    </p>
+                </div>
+
+                <div class="service-card">
+                    <div class="service-icon">
+                        <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <ellipse cx="12" cy="5" rx="9" ry="3"></ellipse>
+                            <path d="M21 12c0 1.66-4 3-9 3s-9-1.34-9-3"></path>
+                            <path d="M3 5v14c0 1.66 4 3 9 3s9-1.34 9-3V5"></path>
+                        </svg>
+                    </div>
+                    <h3 class="service-title">eCommerce Solutions</h3>
+                    <p class="service-description">
+                        Building sophisticated eCommerce platforms with features including product catalogs, 
+                        shopping carts, secure authentication, payment integration, and order management systems. 
+                        Experience creating Amazon-like experiences with modern UI/UX.
+                    </p>
+                </div>
+
+                <div class="service-card">
+                    <div class="service-icon">
+                        <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M12 19l7-7 3 3-7 7-3-3z"></path>
+                            <path d="M18 13l-1.5-7.5L2 2l3.5 14.5L13 18l5-5z"></path>
+                            <path d="M2 2l7.586 7.586"></path>
+                            <circle cx="11" cy="11" r="2"></circle>
+                        </svg>
+                    </div>
+                    <h3 class="service-title">UI-Focused Front-End Development</h3>
+                    <p class="service-description">
+                        Crafting modern, animated, and user-friendly interfaces using Angular, Figma prototypes, 
+                        and cutting-edge CSS techniques. Strong emphasis on user experience, visual consistency, 
+                        and interactive elements that engage users.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects" class="projects-section">
+        <div class="container">
+            <h2 class="section-title gradient-text">Featured Projects</h2>
+            
+            <div class="projects-grid">
+                <div class="project-card">
+                    <div class="project-image">
+                        <span class="project-emoji">🛍️</span>
+                    </div>
+                    <div class="project-content">
+                        <div class="project-header">
+                            <h3 class="project-title">Sansora</h3>
+                            <span class="project-status status-live">Live</span>
+                        </div>
+                        <p class="project-subtitle">Advanced eCommerce Platform</p>
+                        <p class="project-description">
+                            A native eCommerce website inspired by Amazon, featuring comprehensive product management, 
+                            intelligent search, shopping cart, user authentication, and modern responsive UI. Built with 
+                            performance and user experience as top priorities.
+                        </p>
+                        <div class="project-tech">
+                            <span class="tech-tag">Angular</span>
+                            <span class="tech-tag">MongoDB</span>
+                            <span class="tech-tag">REST APIs</span>
+                            <span class="tech-tag">Netlify</span>
+                        </div>
+                        <div class="project-buttons">
+                           <!-- ADD YOUR LINKS HERE -->
+<a href="https://sansora.netlify.app/" target="_blank" class="btn-project btn-view">
+    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+        <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path>
+        <polyline points="15 3 21 3 21 9"></polyline>
+        <line x1="10" y1="14" x2="21" y2="3"></line>
+    </svg>
+    View Project
+</a>
+<a href="https://github.com/AasrithaThalamati/Sansora" target="_blank" class="btn-project btn-code">
+    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+        <path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"></path>
+    </svg>
+    GitHub
+</a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="project-card">
+                    <div class="project-image">
+                        <span class="project-emoji">🤖</span>
+                    </div>
+                    <div class="project-content">
+                        <div class="project-header">
+                            <h3 class="project-title">SANS (LLM)</h3>
+                            <span class="project-status status-progress">In Progress</span>
+                        </div>
+                        <p class="project-subtitle">AI-Powered Assistant</p>
+                        <p class="project-description">
+                            An innovative Large Language Model-driven assistant designed to enhance user experience in web 
+                            applications. Integrates intelligent chat capabilities, smart recommendations, and content generation 
+                            into modern web workflows and eCommerce environments.
+                        </p>
+                        <div class="project-tech">
+                            <span class="tech-tag">AI/LLM</span>
+                            <span class="tech-tag">Python</span>
+                            <span class="tech-tag">Web APIs</span>
+                            <span class="tech-tag">Angular</span>
+                        </div>
+                        <div class="project-buttons">
+                            <button class="btn-project btn-view">
+                                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                    <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path>
+                                    <polyline points="15 3 21 3 21 9"></polyline>
+                                    <line x1="10" y1="14" x2="21" y2="3"></line>
+                                </svg>
+                                View Project
+                            </button>
+                            <a href="https://github.com/AasrithaThalamati/Sansora" target="_blank" class="btn-project btn-code">
+    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+        <path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"></path>
+    </svg>
+    GitHub
+</a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="project-card">
+                    <div class="project-image">
+                        <span class="project-emoji">✨</span>
+                    </div>
+                    <div class="project-content">
+                        <div class="project-header">
+                            <h3 class="project-title">Enhanced Website Replicas</h3>
+                            <span class="project-status status-live">Completed</span>
+                        </div>
+                        <p class="project-subtitle">UI/UX Improvement Projects</p>
+                        <p class="project-description">
+                            A collection of projects replicating and enhancing existing websites with improved design, better 
+                            responsiveness, modern animations, and optimized user flows. Demonstrates ability to reverse-engineer 
+                            and elevate real-world interfaces.
+                        </p>
+                        <div class="project-tech">
+                            <span class="tech-tag">HTML</span>
+                            <span class="tech-tag">CSS</span>
+                            <span class="tech-tag">JavaScript</span>
+                            <span class="tech-tag">Angular</span>
+                        </div>
+                        <div class="project-buttons">
+                            <button class="btn-project btn-view">
+                                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                    <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path>
+                                    <polyline points="15 3 21 3 21 9"></polyline>
+                                    <line x1="10" y1="14" x2="21" y2="3"></line>
+                                </svg>
+                                View Project
+                            </button>
+                            <a href="https://github.com/AasrithaThalamati/Sansora" target="_blank" class="btn-project btn-code">
+    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+        <path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"></path>
+    </svg>
+    GitHub
+</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Experience Section -->
+    <section id="experience" class="experience-section">
+        <div class="container">
+            <h2 class="section-title gradient-text">Experience</h2>
+            
+            <div class="timeline">
+                <div class="timeline-item">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-content">
+                        <span class="timeline-date">Sept 2023 - March 2024</span>
+                        <h3 class="timeline-title">Angular Developer Intern</h3>
+                        <p class="timeline-company">Opus Infiniti • Chennai</p>
+                        <ul class="timeline-list">
+                            <li>Developed dynamic web applications using Angular, TypeScript, and REST APIs</li>
+                            <li>Ensured responsive design and cross-browser compatibility</li>
+                            <li>Collaborated on code reviews, debugging, and performance optimization</li>
+                            <li>Followed Agile workflows and best practices for scalable front-end architecture</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <div class="timeline-item">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-content">
+                        <span class="timeline-date">Sept 2024 - Present</span>
+                        <h3 class="timeline-title">State Student Coordinator</h3>
+                        <p class="timeline-company">Youth United Nation of India (YUCI) • Chennai</p>
+                        <ul class="timeline-list">
+                            <li>Lead student engagement in international relations and diplomacy discussions</li>
+                            <li>Coordinate participation in national and international MUN conferences</li>
+                            <li>Plan and execute cultural, social, and awareness events</li>
+                            <li>Manage outreach programs and social campaigns for community support</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <div class="timeline-item">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-content">
+                        <span class="timeline-date">Aug 2025 - Oct 2025</span>
+                        <h3 class="timeline-title">Treasurer</h3>
+                        <p class="timeline-company">SIMATS MUN Club • Chennai</p>
+                        <ul class="timeline-list">
+                            <li>Managed club finances and budget allocation</li>
+                            <li>Coordinated fundraising activities and sponsorships</li>
+                            <li>Maintained financial records and reports</li>
+                            <li>Supported event planning and execution</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Education Section -->
+    <section id="education" class="education-section">
+        <div class="container">
+            <h2 class="section-title gradient-text">Education</h2>
+            
+            <div class="education-card">
+                <div class="education-icon">
+                    <svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <path d="M22 10v6M2 10l10-5 10 5-10 5z"></path>
+                        <path d="M6 12v5c3 3 9 3 12 0v-5"></path>
+                    </svg>
+                </div>
+                <div class="education-content">
+                    <h3 class="education-degree">B.E. Computer Science and Engineering</h3>
+                    <p class="education-school">SIMATS Engineering, Saveetha University</p>
+                    <p class="education-location">Chennai, Tamil Nadu</p>
+                    <p class="education-duration">2023 - 2027 (Expected)</p>
+                    <p class="education-gpa">CGPA: 9.125/10.0</p>
+                    <div class="education-focus">
+                        <strong>Concentrations:</strong> Cloud Computing, Full-Stack Development
+                    </div>
+                    <div class="education-coursework">
+                        <strong>Related Coursework:</strong>
+                        <div class="coursework-tags">
+                            <span>Programming</span>
+                            <span>Operating Systems</span>
+                            <span>DBMS</span>
+                            <span>Computer Networks</span>
+                            <span>Software Engineering</span>
+                            <span>AI & ML</span>
+                            <span>REST APIs</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Certifications Section -->
+    <section id="certifications" class="certifications-section">
+        <div class="container">
+            <h2 class="section-title gradient-text">Certifications & Activities</h2>
+            
+            <div class="certifications-grid">
+                <div class="cert-card">
+                    <div class="cert-icon">🏆</div>
+                    <h3 class="cert-title">IBM AI Engineering</h3>
+                    <p class="cert-issuer">Coursera</p>
+                    <span class="cert-year">2025 (Ongoing)</span>
+                </div>
+
+                <div class="cert-card">
+                    <div class="cert-icon">🎖️</div>
+                    <h3 class="cert-title">Oracle Database SQL Specialist</h3>
+                    <p class="cert-issuer">Oracle</p>
+                    <span class="cert-year">2024</span>
+                </div>
+
+                <div class="cert-card">
+                    <div class="cert-icon">📊</div>
+                    <h3 class="cert-title">Google Data Analytics</h3>
+                    <p class="cert-issuer">Google</p>
+                    <span class="cert-year">2024</span>
+                </div>
+
+                <div class="cert-card">
+                    <div class="cert-icon">🌐</div>
+                    <h3 class="cert-title">CCNAv7: Introduction to Networks</h3>
+                    <p class="cert-issuer">Cisco</p>
+                    <span class="cert-year">2024</span>
+                </div>
+
+                <div class="cert-card">
+                    <div class="cert-icon">🔧</div>
+                    <h3 class="cert-title">CCNAv7: Switching & Routing</h3>
+                    <p class="cert-issuer">Cisco</p>
+                    <span class="cert-year">2024</span>
+                </div>
+
+                <div class="cert-card">
+                    <div class="cert-icon">🐍</div>
+                    <h3 class="cert-title">PCAP - Python Essentials</h3>
+                    <p class="cert-issuer">Cisco</p>
+                    <span class="cert-year">2024</span>
+                </div>
+
+                <div class="cert-card">
+                    <div class="cert-icon">🔒</div>
+                    <h3 class="cert-title">CCNA: Enterprise Networking</h3>
+                    <p class="cert-issuer">Cisco</p>
+                    <span class="cert-year">2024</span>
+                </div>
+            </div>
+
+            <div class="activities-section">
+                <h3 class="activities-title">Workshops & Activities</h3>
+                <div class="activities-list">
+                    <div class="activity-item">
+                        <span class="activity-dot"></span>
+                        <span>Bootcamp on Full Stack Development - Spark AI Edutech (2025)</span>
+                    </div>
+                    <div class="activity-item">
+                        <span class="activity-dot"></span>
+                        <span>Hack Synergy 2025 - SIMATS Engineering</span>
+                    </div>
+                    <div class="activity-item">
+                        <span class="activity-dot"></span>
+                        <span>Sattam Pesuvom (Semifinals) - News 7 (2025)</span>
+                    </div>
+                    <div class="activity-item">
+                        <span class="activity-dot"></span>
+                        <span>Role Of Data-Centric Generative AI - SIMATS (2024)</span>
+                    </div>
+                    <div class="activity-item">
+                        <span class="activity-dot"></span>
+                        <span>IBM Datathon 2025</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact-section">
+        <div class="container">
+            <h2 class="section-title gradient-text">Let's Build Something Together</h2>
+            <p class="contact-subtitle">
+                I'm open to internships, collaborations, and freelance web development projects.
+            </p>
+
+            <div class="contact-grid">
+                <div class="contact-info">
+                    <div class="contact-item">
+                        <div class="contact-icon">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path>
+                            </svg>
+                        </div>
+                        <div>
+                            <h4>Phone</h4>
+                            <a href="tel:+917010900174">+91 70109 00174</a>
+                        </div>
+                    </div>
+
+                    <div class="contact-item">
+                        <div class="contact-icon">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path>
+                                <polyline points="22,6 12,13 2,6"></polyline>
+                            </svg>
+                        </div>
+                        <div>
+                            <h4>Email</h4>
+                            <a href="mailto:thalamatiaasritha@gmail.com">thalamatiaasritha@gmail.com</a>
+                        </div>
+                    </div>
+
+                    <div class="contact-item">
+                        <div class="contact-icon">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"></path>
+                                <rect x="2" y="9" width="4" height="12"></rect>
+                                <circle cx="4" cy="4" r="2"></circle>
+                            </svg>
+                        </div>
+                        <div>
+                            <h4>LinkedIn</h4>
+                            <a href="https://www.linkedin.com/in/aasritha-thalamati-4b6022286/" target="_blank">Aasritha Thalamati</a>
+                        </div>
+                    </div>
+
+                    <div class="contact-item">
+                        <div class="contact-icon">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"></path>
+                            </svg>
+                        </div>
+                        <div>
+                            <h4>GitHub</h4>
+                            <a href="https://github.com/AasrithaThalamati" target="_blank">AasrithaThalamati</a>
+                        </div>
+                    </div>
+                </div>
+
+                <form class="contact-form" id="contact-form">
+                    <div class="form-group">
+                        <label for="name">Name</label>
+                        <input type="text" id="name" name="name" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="email">Email</label>
+                        <input type="email" id="email" name="email" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="subject">Subject</label>
+                        <input type="text" id="subject" name="subject" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="message">Message</label>
+                        <textarea id="message" name="message" rows="5" required></textarea>
+                    </div>
+
+                    <button type="submit" class="btn btn-submit">
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <line x1="22" y1="2" x2="11" y2="13"></line>
+                            <polygon points="22 2 15 22 11 13 2 9 22 2"></polygon>
+                        </svg>
+                        Send Message
+                    </button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2025 Aasritha Thalamati. All rights reserved.</p>
+            <p class="footer-tagline">Built with passion for innovation</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
